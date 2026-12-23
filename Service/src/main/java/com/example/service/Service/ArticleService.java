@@ -34,19 +34,6 @@ public class ArticleService {
         return false;
     }
     //--------------------DELETE-----------------------------------------
-        public boolean delete(String ID){
-        for (int i=0;i<articles.size();i++){
-         if (articles.get(i).equals(ID)){
-             articles.remove(i);
-             return true;
-         }
-        }
-        return false;
-     }
-
-
-
-    //----------------------UPDATE---------------------------------------
 
     public boolean deleteArticle(String ID) {
 
